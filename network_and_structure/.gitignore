@@ -1,0 +1,6 @@
+data/
+
+# junk
+.github/
+__pycache__/
+.ipynb_checkpoints/
