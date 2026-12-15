@@ -33,7 +33,7 @@ m = shp.merge(clusters, on="place", how="left")
 print("districts without cluster:", m["cluster"].isna().sum())   # should be 0
 
 colors = {0: "#66c2a5", 1: "#8da0cb", 2: "#ffd92f", 3: "#fc8d62", 4: "#e78ac3"}
-names = {k: f"Cluster {k}" for k in colors}
+names = {0: "Italian-speaking", 1: "Asylum-origin groups", 2: "International", 3: "French-speaking", 4: "German-speaking"}
 
 fig, ax = plt.subplots(figsize=(12, 8))
 for k in names:

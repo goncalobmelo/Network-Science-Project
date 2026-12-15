@@ -1,242 +1,242 @@
 node,type,cluster,stability
-Italy,country,0,0.86
-Distretto di Blenio,district,0,0.86
-Distretto di Mendrisio,district,0,0.74
-Dominican Republic,country,0,0.86
-Distretto di Leventina,district,0,0.85
-Distretto di Bellinzona,district,0,0.82
-Distretto di Vallemaggia,district,0,0.86
-Region Moesa,district,0,0.78
-Region Maloja,district,0,0.72
-Bezirk Gersau,district,0,0.64
-Distretto di Riviera,district,0,0.85
-Region Bernina,district,0,0.79
-Cuba,country,0,0.71
-Distretto di Locarno,district,0,0.86
-Syria,country,1,0.78
-Bezirk Thierstein,district,1,0.77
-Bezirk Bucheggberg,district,1,0.76
-Somalia,country,1,0.73
-Bezirk Andelfingen,district,1,0.77
-Wahlkreis Luzern-Land,district,1,0.41
-Kanton Appenzell Innerrhoden,district,1,0.67
-Region Plessur,district,1,0.77
-Verwaltungskreis Thun,district,1,0.79
-Ukraine,country,1,0.78
-Verwaltungskreis Frutigen-Niedersimmental,district,1,0.79
-Bezirk Schleitheim,district,1,0.72
-Bezirk Mittelland,district,1,0.73
-Bezirk Winterthur,district,1,0.77
-Sudan,country,1,0.45
-Thailand,country,1,0.79
-Afghanistan,country,1,0.73
-Bezirk Solothurn,district,1,0.72
-District de la Glâne,district,2,0.98
-Cabo Verde,country,2,0.98
-Togo,country,2,0.98
-District du Gros-de-Vaud,district,2,0.98
-Guinea,country,2,0.98
-Portugal,country,2,0.98
-Morocco,country,2,0.98
-Algeria,country,2,0.98
-Burundi,country,2,0.98
-District de la Sarine,district,2,0.98
-District de Saint-Maurice,district,2,0.98
-District d'Hérens,district,2,0.98
-District de Monthey,district,2,0.98
-Congo (Kinshasa),country,2,0.98
-Spain,country,2,0.94
-District de la Broye-Vully,district,2,0.98
-Senegal,country,2,0.98
-District des Franches-Montagnes,district,2,0.98
-District de la Gruyère,district,2,0.98
-District de Conthey,district,2,0.98
-Ecuador,country,2,0.98
-Brazil,country,2,0.9
-Vietnam,country,2,0.93
-District de Sion,district,2,0.98
-Chile,country,2,0.98
-Peru,country,2,0.96
-District du Jura-Nord vaudois,district,2,0.98
-Georgia,country,2,0.98
-Arrondissement administratif Jura bernois,district,2,0.98
-District de Martigny,district,2,0.98
-District d'Aigle,district,2,0.98
-District de Lausanne,district,2,0.98
-District de la Veveyse,district,2,0.98
-Tunisia,country,2,0.98
-Verwaltungskreis Biel/Bienne,district,2,0.95
-District de la Riviera-Pays-d'Enhaut,district,2,0.88
-District de Morges,district,2,0.98
-Canton de Neuchâtel,district,2,0.98
-District de Delémont,district,2,0.98
-District de l'Ouest lausannois,district,2,0.98
-France,country,2,0.98
-District de la Broye,district,2,0.98
-District de Sierre,district,2,0.98
-Côte d'Ivoire,country,2,0.98
-Belgium,country,2,0.98
-Lebanon,country,2,0.89
-District de Porrentruy,district,2,0.98
-Angola,country,2,0.98
-Cameroon,country,2,0.98
-Colombia,country,2,0.65
-Ethiopia,country,2,0.96
-Bezirk Dorneck,district,3,0.81
-Taiwan (Chinese Taipei),country,3,0.88
-Bangladesh,country,3,0.59
-Japan,country,3,0.88
-Venezuela,country,3,0.47
-Canton de Genève,district,3,0.58
-Bezirk Höfe,district,3,0.89
-Kanton Obwalden,district,3,0.89
-Indonesia,country,3,0.78
-Bezirk Affoltern,district,3,0.87
-Ireland,country,3,0.89
-Nigeria,country,3,0.47
-Argentina,country,3,0.88
-Egypt,country,3,0.64
-Wahlkreis Luzern-Stadt,district,3,0.88
-Norway,country,3,0.89
-Verwaltungskreis Interlaken-Oberhasli,district,3,0.78
-Distretto di Lugano,district,3,0.88
-Sweden,country,3,0.89
-United States,country,3,0.88
-Verwaltungskreis Obersimmental-Saanen,district,3,0.82
-Ghana,country,3,0.63
-Lithuania,country,3,0.87
-Bezirk Arlesheim,district,3,0.89
-Malaysia,country,3,0.88
-District de Lavaux-Oron,district,3,0.88
-Mexico,country,3,0.88
-South Africa,country,3,0.89
-Netherlands,country,3,0.71
-District d'Entremont,district,3,0.89
-Kenya,country,3,0.79
-Greece,country,3,0.86
-Luxembourg,country,3,0.88
-Denmark,country,3,0.89
-Kanton Zug,district,3,0.89
-China,country,3,0.89
-United Kingdom,country,3,0.89
-Latvia,country,3,0.88
-Bezirk Zürich,district,3,0.88
-Canada,country,3,0.88
-Israel,country,3,0.89
-Bezirk Horgen,district,3,0.89
-Bezirk Uster,district,3,0.86
-Finland,country,3,0.89
-Cyprus,country,3,0.88
-Bolivia,country,3,0.58
-District de Nyon,district,3,0.88
-Pakistan,country,3,0.58
-Bezirk Meilen,district,3,0.89
-Kanton Basel-Stadt,district,3,0.88
-Mongolia,country,3,0.44
-Russia,country,3,0.88
-Australia,country,3,0.89
-Estonia,country,3,0.89
-South Korea,country,3,0.88
-Philippines,country,3,0.81
-Verwaltungskreis Bern-Mittelland,district,3,0.47
-Kazakhstan,country,3,0.89
-Kanton Nidwalden,district,3,0.73
-Singapore,country,3,0.89
-Iran,country,3,0.46
-India,country,3,0.87
-Verwaltungskreis Emmental,district,4,0.56
-Wahlkreis Entlebuch,district,4,0.85
-Bezirk Sense,district,4,0.89
-Bezirk Hinwil,district,4,0.88
-Serbia,country,4,0.89
-Wahlkreis Rheintal,district,4,0.89
-Bezirk Küssnacht (SZ),district,4,0.38
-Region Engiadina Bassa / Val Müstair,district,4,0.53
-Region Surselva,district,4,0.76
-Wahlkreis Willisau,district,4,0.89
-Wahlkreis See-Gaster,district,4,0.88
-Bezirk Visp,district,4,0.86
-Austria,country,4,0.74
-Slovakia,country,4,0.89
-Bezirk Thal,district,4,0.89
-Bezirk Laufenburg,district,4,0.89
-Türkiye,country,4,0.89
-Region Landquart,district,4,0.72
-Bezirk Stein,district,4,0.88
-Wahlkreis Toggenburg,district,4,0.89
-Bezirk Einsiedeln,district,4,0.73
-Montenegro,country,4,0.88
-Bezirk Dietikon,district,4,0.89
-Bezirk Reiat,district,4,0.8
-Bulgaria,country,4,0.89
-Wahlkreis Werdenberg,district,4,0.89
-Verwaltungskreis Oberaargau,district,4,0.89
-Bezirk Brig,district,4,0.84
-Eritrea,country,4,0.62
-Sri Lanka,country,4,0.82
-Czechia,country,4,0.76
-Bezirk Goms,district,4,0.76
-Liechtenstein,country,4,0.77
-Bezirk Laufen,district,4,0.82
-Kanton Glarus,district,4,0.89
-Bezirk Gösgen,district,4,0.89
-Bezirk Muri,district,4,0.89
-Bezirk Oberklettgau,district,4,0.76
-Wahlkreis St. Gallen,district,4,0.76
-Bezirk Frauenfeld,district,4,0.89
-Bezirk Raron,district,4,0.86
-Albania,country,4,0.89
-Bezirk Weinfelden,district,4,0.85
-Bezirk Vorderland,district,4,0.74
-Bezirk Zurzach,district,4,0.89
-Bezirk Baden,district,4,0.89
-Croatia,country,4,0.89
-Bezirk Pfäffikon,district,4,0.56
-Poland,country,4,0.89
-Bezirk Münchwilen,district,4,0.89
-Verwaltungskreis Seeland,district,4,0.88
-Bezirk Wasseramt,district,4,0.89
-Bezirk Gäu,district,4,0.89
-Bezirk Lenzburg,district,4,0.89
-Bezirk Olten,district,4,0.89
-Belarus,country,4,0.85
-Bezirk Bremgarten,district,4,0.89
-Kosovo,country,4,0.89
-Wahlkreis Sursee,district,4,0.89
-Bezirk Arbon,district,4,0.89
-Region Viamala,district,4,0.59
-Bezirk Dielsdorf,district,4,0.83
-Romania,country,4,0.89
-Bezirk Aarau,district,4,0.83
-Bezirk Kreuzlingen,district,4,0.8
-Bezirk Sissach,district,4,0.89
-Hungary,country,4,0.88
-Iraq,country,4,0.52
-Bosnia and Herzegovina,country,4,0.89
-Germany,country,4,0.79
-Bezirk Brugg,district,4,0.89
-Slovenia,country,4,0.89
-Bezirk Waldenburg,district,4,0.89
-North Macedonia,country,4,0.89
-Bezirk Lebern,district,4,0.89
-Bezirk See / District du Lac,district,4,0.85
-Wahlkreis Hochdorf,district,4,0.89
-Bezirk Kulm,district,4,0.89
-Region Imboden,district,4,0.77
-Bezirk Hinterland,district,4,0.78
-Bezirk Zofingen,district,4,0.89
-Bezirk Schwyz,district,4,0.88
-Bezirk Rheinfelden,district,4,0.88
-Bezirk Unterklettgau,district,4,0.88
-Region Prättigau / Davos,district,4,0.72
-Wahlkreis Wil,district,4,0.89
-Region Albula,district,4,0.75
-Bezirk March,district,4,0.84
-Kanton Uri,district,4,0.72
-Bezirk Liestal,district,4,0.89
-Wahlkreis Rorschach,district,4,0.89
-Bezirk Leuk,district,4,0.89
-Bezirk Bülach,district,4,0.77
-Moldova,country,4,0.89
-Bezirk Schaffhausen,district,4,0.88
-Wahlkreis Sarganserland,district,4,0.89
+Distretto di Vallemaggia,district,0,0.84
+Ghana,country,0,0.56
+Distretto di Mendrisio,district,0,0.78
+Region Maloja,district,0,0.79
+Italy,country,0,0.84
+Bezirk Dielsdorf,district,0,0.73
+Region Bernina,district,0,0.84
+Dominican Republic,country,0,0.82
+Cuba,country,0,0.75
+Distretto di Locarno,district,0,0.8
+Distretto di Blenio,district,0,0.84
+Distretto di Leventina,district,0,0.83
+Distretto di Bellinzona,district,0,0.83
+Bezirk Bülach,district,0,0.47
+Region Moesa,district,0,0.76
+Venezuela,country,1,0.56
+Verwaltungskreis Emmental,district,1,0.79
+Syria,country,1,0.8
+Verwaltungskreis Bern-Mittelland,district,1,0.76
+Bezirk Hinterland,district,1,0.75
+Somalia,country,1,0.78
+Bezirk Pfäffikon,district,1,0.67
+Wahlkreis Luzern-Stadt,district,1,0.73
+Pakistan,country,1,0.76
+Bezirk Mittelland,district,1,0.71
+Kanton Uri,district,1,0.73
+Region Plessur,district,1,0.8
+Region Viamala,district,1,0.76
+Sri Lanka,country,1,0.58
+Verwaltungskreis Thun,district,1,0.74
+Bezirk Laufen,district,1,0.66
+Nigeria,country,1,0.76
+Verwaltungskreis Frutigen-Niedersimmental,district,1,0.68
+Bezirk Solothurn,district,1,0.77
+Ukraine,country,1,0.72
+Bezirk Thierstein,district,1,0.75
+Bezirk Winterthur,district,1,0.78
+Thailand,country,1,0.78
+Wahlkreis Luzern-Land,district,1,0.72
+Indonesia,country,1,0.74
+Iran,country,1,0.77
+Sudan,country,1,0.66
+Vietnam,country,1,0.7
+Iraq,country,1,0.77
+Eritrea,country,1,0.76
+Afghanistan,country,1,0.75
+Bezirk Andelfingen,district,1,0.74
+Kenya,country,1,0.72
+Finland,country,2,0.91
+United States,country,2,0.91
+Kanton Zug,district,2,0.91
+Denmark,country,2,0.91
+Kanton Obwalden,district,2,0.91
+Kanton Basel-Stadt,district,2,0.91
+District de Nyon,district,2,0.91
+Russia,country,2,0.91
+India,country,2,0.91
+Kanton Nidwalden,district,2,0.84
+Verwaltungskreis Interlaken-Oberhasli,district,2,0.59
+Israel,country,2,0.91
+Ireland,country,2,0.91
+District de Lavaux-Oron,district,2,0.9
+Estonia,country,2,0.91
+Bezirk Meilen,district,2,0.91
+Bezirk Dorneck,district,2,0.77
+Greece,country,2,0.84
+Mexico,country,2,0.88
+Bezirk Uster,district,2,0.9
+Bezirk Affoltern,district,2,0.91
+China,country,2,0.51
+Malaysia,country,2,0.9
+United Kingdom,country,2,0.91
+Bezirk Arlesheim,district,2,0.91
+Argentina,country,2,0.91
+Australia,country,2,0.91
+Bezirk Höfe,district,2,0.91
+Japan,country,2,0.91
+Luxembourg,country,2,0.91
+Verwaltungskreis Obersimmental-Saanen,district,2,0.59
+Taiwan (Chinese Taipei),country,2,0.81
+Norway,country,2,0.91
+Bezirk Horgen,district,2,0.91
+South Korea,country,2,0.91
+Kazakhstan,country,2,0.84
+Bezirk Zürich,district,2,0.91
+Sweden,country,2,0.91
+District d'Entremont,district,2,0.91
+Mongolia,country,2,0.5
+Latvia,country,2,0.91
+Singapore,country,2,0.91
+Lithuania,country,2,0.91
+South Africa,country,2,0.91
+Canada,country,2,0.6
+Philippines,country,2,0.53
+Netherlands,country,2,0.66
+Cyprus,country,2,0.9
+Distretto di Lugano,district,2,0.89
+Bezirk Küssnacht (SZ),district,2,0.54
+District de Martigny,district,3,0.96
+District de la Broye,district,3,0.96
+District de Porrentruy,district,3,0.96
+Ethiopia,country,3,0.63
+Colombia,country,3,0.89
+District de Saint-Maurice,district,3,0.96
+Bolivia,country,3,0.81
+Guinea,country,3,0.96
+Morocco,country,3,0.96
+Algeria,country,3,0.96
+District de la Sarine,district,3,0.96
+Belgium,country,3,0.96
+District d'Aigle,district,3,0.88
+District de Sierre,district,3,0.96
+Peru,country,3,0.96
+District de Delémont,district,3,0.96
+Arrondissement administratif Jura bernois,district,3,0.96
+Cabo Verde,country,3,0.96
+Portugal,country,3,0.96
+Côte d'Ivoire,country,3,0.96
+District de Conthey,district,3,0.96
+Togo,country,3,0.96
+Canton de Neuchâtel,district,3,0.96
+Angola,country,3,0.96
+Spain,country,3,0.96
+Ecuador,country,3,0.96
+Burundi,country,3,0.96
+Verwaltungskreis Biel/Bienne,district,3,0.69
+District d'Hérens,district,3,0.96
+District des Franches-Montagnes,district,3,0.96
+Egypt,country,3,0.69
+Canton de Genève,district,3,0.81
+District de la Broye-Vully,district,3,0.96
+District de Lausanne,district,3,0.96
+District de la Gruyère,district,3,0.96
+Tunisia,country,3,0.96
+Georgia,country,3,0.96
+District de l'Ouest lausannois,district,3,0.96
+District de la Glâne,district,3,0.96
+Bangladesh,country,3,0.81
+Senegal,country,3,0.96
+Lebanon,country,3,0.96
+Cameroon,country,3,0.96
+District de Morges,district,3,0.96
+Congo (Kinshasa),country,3,0.96
+District de Monthey,district,3,0.96
+District de la Riviera-Pays-d'Enhaut,district,3,0.96
+Chile,country,3,0.96
+District du Gros-de-Vaud,district,3,0.96
+Brazil,country,3,0.81
+France,country,3,0.96
+District de la Veveyse,district,3,0.96
+District du Jura-Nord vaudois,district,3,0.96
+District de Sion,district,3,0.96
+Wahlkreis St. Gallen,district,4,0.58
+North Macedonia,country,4,0.73
+Bezirk Frauenfeld,district,4,0.7
+Bezirk Bremgarten,district,4,0.73
+Poland,country,4,0.71
+Liechtenstein,country,4,0.69
+Bezirk Arbon,district,4,0.69
+Bezirk Raron,district,4,0.69
+Bezirk Hinwil,district,4,0.67
+Bezirk See / District du Lac,district,4,0.73
+Wahlkreis Sursee,district,4,0.72
+Bezirk Vorderland,district,4,0.52
+Romania,country,4,0.72
+Bezirk Weinfelden,district,4,0.7
+Bezirk Visp,district,4,0.64
+Wahlkreis Rheintal,district,4,0.73
+Bosnia and Herzegovina,country,4,0.7
+Bezirk Gersau,district,4,0.41
+Serbia,country,4,0.72
+Region Landquart,district,4,0.51
+Wahlkreis See-Gaster,district,4,0.67
+Austria,country,4,0.55
+Region Prättigau / Davos,district,4,0.55
+Bezirk Gösgen,district,4,0.71
+Region Engiadina Bassa / Val Müstair,district,4,0.57
+Wahlkreis Willisau,district,4,0.71
+Wahlkreis Hochdorf,district,4,0.72
+Bezirk Unterklettgau,district,4,0.71
+Bezirk Zofingen,district,4,0.72
+Bezirk Olten,district,4,0.72
+Bezirk Oberklettgau,district,4,0.55
+Albania,country,4,0.72
+Bezirk Schaffhausen,district,4,0.57
+Kanton Appenzell Innerrhoden,district,4,0.39
+Bezirk Waldenburg,district,4,0.7
+Bezirk Lebern,district,4,0.58
+Bezirk Laufenburg,district,4,0.64
+Bezirk Reiat,district,4,0.53
+Bezirk Goms,district,4,0.58
+Region Albula,district,4,0.56
+Moldova,country,4,0.73
+Distretto di Riviera,district,4,0.56
+Slovakia,country,4,0.67
+Bezirk Gäu,district,4,0.72
+Türkiye,country,4,0.6
+Belarus,country,4,0.71
+Bezirk Einsiedeln,district,4,0.5
+Wahlkreis Rorschach,district,4,0.72
+Bezirk Sense,district,4,0.73
+Bulgaria,country,4,0.73
+Region Imboden,district,4,0.59
+Bezirk Kulm,district,4,0.72
+Croatia,country,4,0.73
+Bezirk Leuk,district,4,0.72
+Czechia,country,4,0.58
+Bezirk Brugg,district,4,0.72
+Bezirk Brig,district,4,0.48
+Bezirk Stein,district,4,0.67
+Verwaltungskreis Oberaargau,district,4,0.65
+Bezirk Sissach,district,4,0.59
+Bezirk Thal,district,4,0.73
+Bezirk Rheinfelden,district,4,0.53
+Wahlkreis Werdenberg,district,4,0.72
+Wahlkreis Entlebuch,district,4,0.48
+Bezirk Bucheggberg,district,4,0.29
+Bezirk Kreuzlingen,district,4,0.54
+Bezirk Zurzach,district,4,0.69
+Wahlkreis Toggenburg,district,4,0.72
+Bezirk Aarau,district,4,0.52
+Bezirk Schwyz,district,4,0.71
+Bezirk Muri,district,4,0.71
+Region Surselva,district,4,0.57
+Kanton Glarus,district,4,0.73
+Bezirk Münchwilen,district,4,0.72
+Germany,country,4,0.52
+Bezirk Dietikon,district,4,0.72
+Bezirk Liestal,district,4,0.7
+Wahlkreis Sarganserland,district,4,0.73
+Bezirk Schleitheim,district,4,0.52
+Bezirk March,district,4,0.71
+Kosovo,country,4,0.72
+Wahlkreis Wil,district,4,0.72
+Bezirk Lenzburg,district,4,0.68
+Bezirk Baden,district,4,0.72
+Bezirk Wasseramt,district,4,0.59
+Hungary,country,4,0.69
+Slovenia,country,4,0.72
+Verwaltungskreis Seeland,district,4,0.71
+Montenegro,country,4,0.71
